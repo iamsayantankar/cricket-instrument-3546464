@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CricGear — Premium Cricket Equipment Store</title>
 <meta name="description" content="Shop premium cricket gear — gloves, pads, jerseys, wickets, balls, bats and more. Order instantly on WhatsApp.">
+<meta name="theme-color" content="#065c2b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CricGear">
+<meta property="og:title" content="CricGear: cricket gear, order on WhatsApp">
+<meta property="og:description" content="Bats, balls, gloves, pads, jerseys, stumps and more. Choose your size and order on WhatsApp.">
+<meta property="og:url" content="__SITE_URL__/">
+<meta property="og:image" content="__SITE_URL__/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23b3261e'/%3E%3Cpath d='M11 3q5 13 0 26M21 3q-5 13 0 26' fill='none' stroke='white' stroke-width='2' stroke-dasharray='3 2'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportingGoodsStore","name":"CricGear","telephone":"+919057008312","description":"Cricket gear: bats, balls, gloves, pads, jerseys, stumps, helmets, shoes and kit bags. Order on WhatsApp."}</script>
 <style>
   :root{
     --green:#0a7d3c;
@@ -187,6 +199,17 @@
     box-shadow:0 0 0 0 rgba(37,211,102,.5);animation:pulse 2s infinite}
   @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
 
+  /* ---------- FILTER + OPTIONS ---------- */
+  .filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:-14px 0 32px}
+  .filters[hidden],.card[hidden]{display:none}
+  .filters button{font:inherit;font-weight:600;font-size:.94rem;min-height:44px;padding:8px 18px;border-radius:999px;
+    border:1px solid #cfdcd3;background:#fff;color:var(--ink);cursor:pointer}
+  .filters button:hover{border-color:var(--green)}
+  .filters button[aria-pressed=true]{background:var(--green-dark);border-color:var(--green-dark);color:#fff}
+  .opt{display:flex;align-items:center;gap:12px;margin-bottom:14px;font-size:.92rem;font-weight:600}
+  .opt select{flex:1;min-width:0;font:inherit;font-size:16px;font-weight:400;min-height:44px;padding:8px 12px;border:1px solid #cfdcd3;border-radius:12px;background:#fff;color:var(--ink)}
+  a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--green-light);outline-offset:3px}
+
   /* ---------- RESPONSIVE ---------- */
   @media(max-width:900px){
     .hero-grid{grid-template-columns:1fr}
@@ -200,6 +223,14 @@
   @media(max-width:560px){
     .grid,.features .grid{grid-template-columns:1fr}
     .hero h1{font-size:2rem}
+    .hero{padding:44px 0 50px}
+    .hero-visual{height:330px}
+    .fc1{width:180px;height:180px;left:0}
+    .fc2{width:136px;height:136px;top:22px}
+    .fc3{width:136px;height:136px;left:22px}
+    .fc4{width:150px;height:150px;bottom:6px;right:0}
+    .hero-stats b{font-size:1.3rem;white-space:nowrap}
+    .sec-head h2{font-size:1.8rem;line-height:1.2}
     .hero-stats{gap:22px}
     .cta-band{padding:36px 22px}
     .cta-band h2{font-size:1.7rem}
@@ -212,18 +243,18 @@
 <!-- ============ HEADER ============ -->
 <header>
   <div class="wrap nav">
-    <a class="logo" href="https://wa.me/919057008312">
+    <a class="logo" href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">
       <span class="mark">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20 18 6"/><path d="m15 3 6 6-3 3-6-6z"/><circle cx="7" cy="17" r="2" fill="currentColor" stroke="none"/></svg>
       </span>
       Cric<b>Gear</b>
     </a>
     <nav class="nav-links">
-      <a href="https://wa.me/919057008312">Products</a>
-      <a href="https://wa.me/919057008312">Why Us</a>
-      <a href="https://wa.me/919057008312">Contact</a>
+      <a href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">Products</a>
+      <a href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">Why Us</a>
+      <a href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">Contact</a>
     </nav>
-    <a class="btn btn-wa" href="https://wa.me/919057008312">
+    <a class="btn btn-wa" href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
       Order Now
     </a>
@@ -238,11 +269,11 @@
       <h1>Gear up for the <span>big match</span> with pro-grade cricket kit</h1>
       <p>Bats, gloves, pads, jerseys, stumps and more — premium quality at unbeatable prices. Pick what you need and order in seconds on WhatsApp.</p>
       <div class="hero-cta">
-        <a class="btn btn-wa" href="https://wa.me/919057008312">
+        <a class="btn btn-wa" href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
           Chat & Order
         </a>
-        <a class="btn btn-ghost" href="https://wa.me/919057008312">Browse Products →</a>
+        <a class="btn btn-ghost" href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">Browse Products →</a>
       </div>
       <div class="hero-stats">
         <div><b>9</b><span>Product categories</span></div>
@@ -253,16 +284,16 @@
 
     <!-- hero collage -->
     <div class="hero-visual">
-      <a class="float-card fc1" href="https://wa.me/919057008312" title="Cricket ball">
+      <a class="float-card fc1" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Cricket%20ball.%20Please%20share%20price%20and%20availability." title="Cricket ball">
         <img class="p-ball" src="images/ball.jpg" alt="Cricket ball">
       </a>
-      <a class="float-card fc2" href="https://wa.me/919057008312" title="Cricket jersey">
+      <a class="float-card fc2" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Cricket%20jersey.%20Please%20share%20price%20and%20availability." title="Cricket jersey">
         <img class="p-jersey" src="images/jersey.jpg" alt="Cricket jersey">
       </a>
-      <a class="float-card fc3" href="https://wa.me/919057008312" title="Batting gloves">
+      <a class="float-card fc3" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Batting%20gloves.%20Please%20share%20price%20and%20availability." title="Batting gloves">
         <img class="p-gloves" src="images/gloves.jpg" alt="Batting gloves">
       </a>
-      <a class="float-card fc4" href="https://wa.me/919057008312" title="Batting helmet">
+      <a class="float-card fc4" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Batting%20helmet.%20Please%20share%20price%20and%20availability." title="Batting helmet">
         <img class="p-helmet" src="images/helmet.jpg" alt="Batting helmet">
       </a>
     </div>
@@ -278,128 +309,144 @@
       <p>Tap any product to order instantly on WhatsApp — we'll confirm your size, colour and delivery details.</p>
     </div>
 
+    <div class="filters" role="group" aria-label="Filter products" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="play" aria-pressed="false">Bat, ball &amp; stumps</button>
+      <button type="button" data-filter="protection" aria-pressed="false">Protection</button>
+      <button type="button" data-filter="wear" aria-pressed="false">Jersey &amp; shoes</button>
+      <button type="button" data-filter="bags" aria-pressed="false">Kit bags</button>
+    </div>
+
     <div class="grid">
 
       <!-- Batting Gloves -->
-      <a class="card" href="https://wa.me/919057008312">
-        <div class="thumb bg-b">
+      <article class="card" data-cat="protection" data-name="Batting Gloves">
+        <a class="thumb bg-b" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Batting%20Gloves.%20Please%20share%20price%20and%20availability." aria-label="Order Batting Gloves on WhatsApp">
           <span class="tag">Popular</span>
           <img class="p-gloves" src="images/gloves.jpg" alt="Batting gloves" loading="lazy">
-        </div>
+        </a>
         <div class="card-body">
           <h3>Batting Gloves</h3>
           <p class="desc">High-density foam protection with breathable leather palm. All sizes available.</p>
           <div class="price"><span class="now">₹899</span><span class="was">₹1,299</span><span class="off">31% OFF</span></div>
-          <span class="btn btn-wa">Order on WhatsApp</span>
+          <label class="opt"><span>Size</span><select data-label="Size"><option value="">Choose size</option><option>Boys</option><option>Youth</option><option>Men</option></select></label>
+          <a class="btn btn-wa" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Batting%20Gloves.%20Please%20share%20price%20and%20availability.">Order on WhatsApp</a>
         </div>
-      </a>
+      </article>
 
       <!-- Batting Pads -->
-      <a class="card" href="https://wa.me/919057008312">
-        <div class="thumb bg-a">
+      <article class="card" data-cat="protection" data-name="Batting Pads">
+        <a class="thumb bg-a" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Batting%20Pads.%20Please%20share%20price%20and%20availability." aria-label="Order Batting Pads on WhatsApp">
           <img class="p-pads" src="images/pads.jpg" alt="White batting pads" loading="lazy">
-        </div>
+        </a>
         <div class="card-body">
           <h3>Batting Pads</h3>
           <p class="desc">Lightweight leg guards with reinforced knee roll for full protection at the crease.</p>
           <div class="price"><span class="now">₹1,499</span><span class="was">₹2,199</span><span class="off">32% OFF</span></div>
-          <span class="btn btn-wa">Order on WhatsApp</span>
+          <label class="opt"><span>Size</span><select data-label="Size"><option value="">Choose size</option><option>Boys</option><option>Youth</option><option>Men</option></select></label>
+          <a class="btn btn-wa" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Batting%20Pads.%20Please%20share%20price%20and%20availability.">Order on WhatsApp</a>
         </div>
-      </a>
+      </article>
 
       <!-- T-Shirt / Jersey -->
-      <a class="card" href="https://wa.me/919057008312">
-        <div class="thumb bg-c">
+      <article class="card" data-cat="wear" data-name="Team Jersey / T-Shirt">
+        <a class="thumb bg-c" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Team%20Jersey%20/%20T-Shirt.%20Please%20share%20price%20and%20availability." aria-label="Order Team Jersey / T-Shirt on WhatsApp">
           <span class="tag">New</span>
           <img class="p-jersey" src="images/jersey.jpg" alt="Cricket jersey" loading="lazy">
-        </div>
+        </a>
         <div class="card-body">
           <h3>Team Jersey / T-Shirt</h3>
           <p class="desc">Dri-fit polyester jersey, custom name & number printing available on request.</p>
           <div class="price"><span class="now">₹549</span><span class="was">₹799</span><span class="off">31% OFF</span></div>
-          <span class="btn btn-wa">Order on WhatsApp</span>
+          <label class="opt"><span>Size</span><select data-label="Size"><option value="">Choose size</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select></label>
+          <a class="btn btn-wa" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Team%20Jersey%20/%20T-Shirt.%20Please%20share%20price%20and%20availability.">Order on WhatsApp</a>
         </div>
-      </a>
+      </article>
 
       <!-- Wickets / Stumps -->
-      <a class="card" href="https://wa.me/919057008312">
-        <div class="thumb bg-d">
+      <article class="card" data-cat="play" data-name="Wicket Stumps Set">
+        <a class="thumb bg-d" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Wicket%20Stumps%20Set.%20Please%20share%20price%20and%20availability." aria-label="Order Wicket Stumps Set on WhatsApp">
           <img class="p-stumps" src="images/stumps.jpg" alt="Wicket stumps with bails" loading="lazy">
-        </div>
+        </a>
         <div class="card-body">
           <h3>Wicket Stumps Set</h3>
           <p class="desc">Premium wooden stumps with bails — spring base option available. Full set of 3.</p>
           <div class="price"><span class="now">₹699</span><span class="was">₹999</span><span class="off">30% OFF</span></div>
-          <span class="btn btn-wa">Order on WhatsApp</span>
+          <label class="opt"><span>Type</span><select data-label="Type"><option value="">Choose type</option><option>Ground stumps</option><option>Spring base</option></select></label>
+          <a class="btn btn-wa" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Wicket%20Stumps%20Set.%20Please%20share%20price%20and%20availability.">Order on WhatsApp</a>
         </div>
-      </a>
+      </article>
 
       <!-- Cricket Ball -->
-      <a class="card" href="https://wa.me/919057008312">
-        <div class="thumb bg-e">
+      <article class="card" data-cat="play" data-name="Leather Cricket Ball">
+        <a class="thumb bg-e" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Leather%20Cricket%20Ball.%20Please%20share%20price%20and%20availability." aria-label="Order Leather Cricket Ball on WhatsApp">
           <span class="tag">Popular</span>
           <img class="p-ball" src="images/ball.jpg" alt="Red leather cricket ball" loading="lazy">
-        </div>
+        </a>
         <div class="card-body">
           <h3>Leather Cricket Ball</h3>
           <p class="desc">Hand-stitched 4-piece leather ball. Available in red, white & pink for all formats.</p>
           <div class="price"><span class="now">₹399</span><span class="was">₹599</span><span class="off">33% OFF</span></div>
-          <span class="btn btn-wa">Order on WhatsApp</span>
+          <label class="opt"><span>Colour</span><select data-label="Colour"><option value="">Choose colour</option><option>Red</option><option>White</option><option>Pink</option></select></label>
+          <a class="btn btn-wa" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Leather%20Cricket%20Ball.%20Please%20share%20price%20and%20availability.">Order on WhatsApp</a>
         </div>
-      </a>
+      </article>
 
       <!-- Cricket Bat -->
-      <a class="card" href="https://wa.me/919057008312">
-        <div class="thumb bg-f">
+      <article class="card" data-cat="play" data-name="Kashmir Willow Bat">
+        <a class="thumb bg-f" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Kashmir%20Willow%20Bat.%20Please%20share%20price%20and%20availability." aria-label="Order Kashmir Willow Bat on WhatsApp">
           <span class="tag">Premium</span>
           <img class="p-bat" src="images/bat.jpg" alt="Wooden cricket bat" loading="lazy">
-        </div>
+        </a>
         <div class="card-body">
           <h3>Kashmir Willow Bat</h3>
           <p class="desc">Grade-A Kashmir willow with full profile & big edges. Short handle, ready to play.</p>
           <div class="price"><span class="now">₹1,899</span><span class="was">₹2,999</span><span class="off">37% OFF</span></div>
-          <span class="btn btn-wa">Order on WhatsApp</span>
+          <label class="opt"><span>Size</span><select data-label="Size"><option value="">Choose size</option><option>Size 5</option><option>Size 6</option><option>Short handle</option></select></label>
+          <a class="btn btn-wa" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Kashmir%20Willow%20Bat.%20Please%20share%20price%20and%20availability.">Order on WhatsApp</a>
         </div>
-      </a>
+      </article>
 
       <!-- Helmet -->
-      <a class="card" href="https://wa.me/919057008312">
-        <div class="thumb bg-g">
+      <article class="card" data-cat="protection" data-name="Batting Helmet">
+        <a class="thumb bg-g" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Batting%20Helmet.%20Please%20share%20price%20and%20availability." aria-label="Order Batting Helmet on WhatsApp">
           <img class="p-helmet" src="images/helmet.jpg" alt="Black batting helmet" loading="lazy">
-        </div>
+        </a>
         <div class="card-body">
           <h3>Batting Helmet</h3>
           <p class="desc">Helmet with steel grille and adjustable fit. Protects against fast bowling.</p>
           <div class="price"><span class="now">₹1,199</span><span class="was">₹1,699</span><span class="off">29% OFF</span></div>
-          <span class="btn btn-wa">Order on WhatsApp</span>
+          <label class="opt"><span>Size</span><select data-label="Size"><option value="">Choose size</option><option>S</option><option>M</option><option>L</option></select></label>
+          <a class="btn btn-wa" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Batting%20Helmet.%20Please%20share%20price%20and%20availability.">Order on WhatsApp</a>
         </div>
-      </a>
+      </article>
 
       <!-- Kit Bag -->
-      <a class="card" href="https://wa.me/919057008312">
-        <div class="thumb bg-h">
+      <article class="card" data-cat="bags" data-name="Cricket Kit Bag">
+        <a class="thumb bg-h" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Cricket%20Kit%20Bag.%20Please%20share%20price%20and%20availability." aria-label="Order Cricket Kit Bag on WhatsApp">
           <img class="p-bag" src="images/bag.jpg" alt="Cricket kit bag" loading="lazy">
-        </div>
+        </a>
         <div class="card-body">
           <h3>Cricket Kit Bag</h3>
           <p class="desc">Spacious wheelie kit bag with separate bat sleeve & shoe compartment. Fits a full kit.</p>
           <div class="price"><span class="now">₹1,599</span><span class="was">₹2,299</span><span class="off">30% OFF</span></div>
-          <span class="btn btn-wa">Order on WhatsApp</span>
+          <a class="btn btn-wa" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Cricket%20Kit%20Bag.%20Please%20share%20price%20and%20availability.">Order on WhatsApp</a>
         </div>
-      </a>
+      </article>
 
       <!-- Shoes / Spikes -->
-      <a class="card" href="https://wa.me/919057008312">
-        <div class="thumb bg-a">
+      <article class="card" data-cat="wear" data-name="Cricket Shoes">
+        <a class="thumb bg-a" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Cricket%20Shoes.%20Please%20share%20price%20and%20availability." aria-label="Order Cricket Shoes on WhatsApp">
           <img class="p-shoes" src="images/shoes.jpg" alt="Cricket shoes" loading="lazy">
-        </div>
+        </a>
         <div class="card-body">
           <h3>Cricket Shoes</h3>
           <p class="desc">Lightweight spikes with superior grip & ankle support for batting and bowling.</p>
           <div class="price"><span class="now">₹1,299</span><span class="was">₹1,899</span><span class="off">32% OFF</span></div>
-          <span class="btn btn-wa">Order on WhatsApp</span>
+          <label class="opt"><span>Size</span><select data-label="Size"><option value="">Choose size</option><option>UK 6</option><option>UK 7</option><option>UK 8</option><option>UK 9</option><option>UK 10</option><option>UK 11</option></select></label>
+          <a class="btn btn-wa" href="https://wa.me/919057008312?text=Hi%2C%20I%20want%20to%20order%3A%20Cricket%20Shoes.%20Please%20share%20price%20and%20availability.">Order on WhatsApp</a>
         </div>
-      </a>
+      </article>
 
     </div>
   </div>
@@ -444,7 +491,7 @@
     <div class="cta-band">
       <h2>Ready to order your kit?</h2>
       <p>Message us on WhatsApp now — tell us what you need and we'll share prices, sizes and photos instantly.</p>
-      <a class="btn" href="https://wa.me/919057008312">
+      <a class="btn" href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
         Chat on WhatsApp — +91 90570 08312
       </a>
@@ -457,7 +504,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="logo" href="https://wa.me/919057008312">
+        <a class="logo" href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">
           <span class="mark"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20 18 6"/><path d="m15 3 6 6-3 3-6-6z"/><circle cx="7" cy="17" r="2" fill="currentColor" stroke="none"/></svg></span>
           Cric<b style="color:var(--wa)">Gear</b>
         </a>
@@ -466,28 +513,28 @@
       <div>
         <h5>Products</h5>
         <ul>
-          <li><a href="https://wa.me/919057008312">Gloves</a></li>
-          <li><a href="https://wa.me/919057008312">Pads</a></li>
-          <li><a href="https://wa.me/919057008312">Jerseys & T-Shirts</a></li>
-          <li><a href="https://wa.me/919057008312">Bats & Balls</a></li>
+          <li><a href="https://wa.me/919057008312?text=Hi%2C%20I%20have%20a%20question%20about%3A%20Gloves">Gloves</a></li>
+          <li><a href="https://wa.me/919057008312?text=Hi%2C%20I%20have%20a%20question%20about%3A%20Pads">Pads</a></li>
+          <li><a href="https://wa.me/919057008312?text=Hi%2C%20I%20have%20a%20question%20about%3A%20Jerseys%20%26%20T-Shirts">Jerseys & T-Shirts</a></li>
+          <li><a href="https://wa.me/919057008312?text=Hi%2C%20I%20have%20a%20question%20about%3A%20Bats%20%26%20Balls">Bats & Balls</a></li>
         </ul>
       </div>
       <div>
         <h5>Company</h5>
         <ul>
-          <li><a href="https://wa.me/919057008312">About Us</a></li>
-          <li><a href="https://wa.me/919057008312">Shipping</a></li>
-          <li><a href="https://wa.me/919057008312">Returns</a></li>
-          <li><a href="https://wa.me/919057008312">Support</a></li>
+          <li><a href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">About Us</a></li>
+          <li><a href="https://wa.me/919057008312?text=Hi%2C%20I%20have%20a%20question%20about%3A%20Shipping">Shipping</a></li>
+          <li><a href="https://wa.me/919057008312?text=Hi%2C%20I%20have%20a%20question%20about%3A%20Returns">Returns</a></li>
+          <li><a href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">Support</a></li>
         </ul>
       </div>
       <div>
         <h5>Get in touch</h5>
         <ul>
-          <li><a href="https://wa.me/919057008312">📱 WhatsApp: +91 90570 08312</a></li>
-          <li><a href="https://wa.me/919057008312">💬 Order anytime, 7 days a week</a></li>
+          <li><a href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">📱 WhatsApp: +91 90570 08312</a></li>
+          <li><a href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">💬 Order anytime, 7 days a week</a></li>
         </ul>
-        <a class="btn btn-wa" style="margin-top:8px" href="https://wa.me/919057008312">
+        <a class="btn btn-wa" style="margin-top:8px" href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear.">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
           Message Us
         </a>
@@ -502,10 +549,37 @@
 </footer>
 
 <!-- ============ FLOATING WHATSAPP ============ -->
-<a class="wa-float" href="https://wa.me/919057008312" aria-label="Order on WhatsApp">
+<a class="wa-float" href="https://wa.me/919057008312?text=Hi%20CricGear%2C%20I%20want%20to%20know%20about%20your%20cricket%20gear." aria-label="Order on WhatsApp">
   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   <span class="lbl">Order on WhatsApp</span>
 </a>
+
+<script>
+  // Adds the chosen size/colour to the WhatsApp message.
+  document.querySelectorAll('.card select').forEach(function (sel) {
+    function update() {
+      var card = sel.closest('.card');
+      var pick = sel.value ? ' (' + sel.dataset.label + ': ' + sel.value + ')' : '';
+      var text = 'Hi, I want to order: ' + card.dataset.name + pick + '. Please share price and availability.';
+      card.querySelectorAll('a').forEach(function (a) {
+        a.href = 'https://wa.me/919057008312?text=' + encodeURIComponent(text);
+      });
+    }
+    sel.addEventListener('change', update);
+    update(); // browsers can restore an earlier choice on reload
+  });
+  // Product filter.
+  var bar = document.querySelector('.filters');
+  bar.hidden = false;
+  bar.addEventListener('click', function (e) {
+    var btn = e.target.closest('button');
+    if (!btn) return;
+    bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b === btn); });
+    document.querySelectorAll('.card').forEach(function (c) {
+      c.hidden = btn.dataset.filter !== 'all' && c.dataset.cat !== btn.dataset.filter;
+    });
+  });
+</script>
 
 </body>
 </html>

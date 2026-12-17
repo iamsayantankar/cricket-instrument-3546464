@@ -12,4 +12,4 @@ Demo photos from Wikimedia Commons, resized, and cropped on the page by CSS.
 | jersey.jpg | SpesBona | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Namibia_cricket_jersey_voorkant.jpg) |
 | helmet.jpg | Gpkp | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Black_helmet_(cricket),_RR_Nagar,_Bangalore_(2026).jpg) |
 | bat.jpg | Lionel Allorge | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Cricket_bat_01.jpg) |
-| ball.jpg | Marie-Lan Nguyen | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | [Commons](https://commons.wikimedia.org/wiki/File:GandM_Purist_156g_cricket_ball_n01.jpg) |
+| ball.jpg, share.jpg | Marie-Lan Nguyen | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | [Commons](https://commons.wikimedia.org/wiki/File:GandM_Purist_156g_cricket_ball_n01.jpg) |
